@@ -1,0 +1,2 @@
+# Add dependencies here as projects need them, one per line, with versions pinned.
+# Example: requests==2.32.0
